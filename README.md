@@ -10,7 +10,7 @@ One web app with three checks for things that can be faked:
 
 Each check gives a **verdict**, a **percentage** and a **stamp** (Flagged, Clear or Inconclusive). Everything you check can be filed into a **case file** and downloaded as a **PDF report**.
 
-**Live app:** _add your Streamlit link here_
+**Live app:** https://YOUR-LINK
 
 ## What you can do in the app
 
@@ -49,26 +49,4 @@ pip install -r requirements.txt
 streamlit run app.py
 ```
 
-The three model files are not stored in this repository because they are large. On first use the app downloads them automatically from the Hugging Face model repo `ShrutiBhatt06/forgery-detector-models`. The voice model is the biggest, so the first voice check takes longer.
-
-## Project files
-
-| File | What it is |
-|---|---|
-| `app.py` | The whole Streamlit app: models, checks, report and page design |
-| `requirements.txt` | Python packages the app needs |
-| `README.md` | This page |
-
-## Datasets used for training
-
-- Voice: Fake-or-Real (FoR)
-- Face: 140k Real and Fake Faces (real FFHQ photos vs StyleGAN faces)
-- Signature: CEDAR signature dataset
-
-## Tech stack
-
-Python, PyTorch, timm, Hugging Face Transformers, OpenCV, Streamlit, ReportLab, Three.js and GSAP (for the animated header). Hosted on Streamlit Community Cloud, with model files on Hugging Face.
-
-## Author
-
-Shruti Bhatt
+The three model files are not stored in this repository because they are large. On first use the app downloads them automatically from the Hugging Face model repo
