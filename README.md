@@ -10,7 +10,7 @@ One web app with three checks for things that can be faked:
 
 Each check gives a **verdict**, a **percentage** and a **stamp** (Flagged, Clear or Inconclusive). Everything you check can be filed into a **case file** and downloaded as a **PDF report**.
 
-**Live app:** https://YOUR-LINK
+**Live app:** https://forgery-detector-hxyuvbtgmlinawevai3bhk.streamlit.app/
 
 ## What you can do in the app
 
