@@ -264,7 +264,7 @@ button[data-baseweb="tab"] p{font-family:'Syne',sans-serif;font-weight:700;font-
 .tile{padding:1.4rem 56px 1.3rem;border-right:3px solid var(--ink)}.tile:last-child{border-right:0}
 .tile.hot{background:var(--red);color:var(--paper)}
 .tile .k{font-family:'Syne',sans-serif;font-weight:700;font-size:.8rem;letter-spacing:.12em;text-transform:uppercase}
-.tile .n{font-family:'DM Sans',sans-serif;font-weight:600;font-size:3.2rem;line-height:1.1;letter-spacing:-.02em;font-variant-numeric:tabular-nums;margin-top:.3rem}
+.tile .n{font-family:'Syne',sans-serif;font-weight:800;font-size:2rem;line-height:1.1;letter-spacing:-.01em;margin-top:.4rem}
 .tile .d{font-size:.9rem}
 .step{font-family:'Syne',sans-serif;font-weight:700;font-size:.8rem;letter-spacing:.12em;text-transform:uppercase;margin:1.4rem 0 .4rem}
 .hint{opacity:.75;font-size:.98rem}
@@ -282,7 +282,7 @@ button[data-baseweb="tab"] p{font-family:'Syne',sans-serif;font-weight:700;font-
 .stamp.red{color:var(--red)}.stamp.blue{color:var(--blue)}.stamp.yellow{color:var(--ink);background:var(--yellow);border-color:var(--ink)}
 @keyframes stampin{0%{transform:rotate(-20deg) scale(2.2);opacity:0}60%{opacity:1}100%{transform:rotate(-6deg) scale(1);opacity:1}}
 @media (prefers-reduced-motion:reduce){.stamp{animation:none}}
-@media (max-width:700px){[data-testid="stTabs"]{padding:0 18px}.tile{padding:1rem 18px}.tile .n{font-size:2rem}.tile .d{display:none}.verdict .vnum{font-size:4rem}.stamp{position:static;display:inline-block;margin-bottom:.6rem}}
+@media (max-width:700px){[data-testid="stTabs"]{padding:0 18px}.tile{padding:1rem 18px}.tile .n{font-size:1.15rem}.tile .d{display:none}.verdict .vnum{font-size:4rem}.stamp{position:static;display:inline-block;margin-bottom:.6rem}}
 </style>
 """
 
@@ -441,9 +441,9 @@ def main():
     st.set_page_config(page_title="Forgery Detector", page_icon="🔍", layout="wide")
     st.markdown(THEME_CSS, unsafe_allow_html=True)
     embed_hero()
-    st.markdown('<div class="strip"><div class="tile"><div class="k">Voice</div><div class="n">90%</div><div class="d">tested accuracy</div></div>'
-                '<div class="tile hot"><div class="k">Face</div><div class="n">89%</div><div class="d">tested accuracy, new data</div></div>'
-                '<div class="tile"><div class="k">Signature</div><div class="n">95.7%</div><div class="d">tested accuracy</div></div></div>', unsafe_allow_html=True)
+    st.markdown('<div class="strip"><div class="tile"><div class="k">Voice</div><div class="n">Real or cloned?</div><div class="d">Is the speaker a real person or an AI-cloned voice?</div></div>'
+                '<div class="tile hot"><div class="k">Face</div><div class="n">Real or generated?</div><div class="d">Is the face a real photo or AI-generated?</div></div>'
+                '<div class="tile"><div class="k">Signature</div><div class="n">Genuine or forged?</div><div class="d">Does it match the genuine signature?</div></div></div>', unsafe_allow_html=True)
     if "results" not in st.session_state: st.session_state.results = {}
     if "inputs" not in st.session_state: st.session_state.inputs = {}
     tabs = st.tabs(["Voice", "Face", "Signature", "Case file", "Robustness lab", "Limits"])
